@@ -18,7 +18,7 @@ export default {
           id: 2,
           name: 'Indrabath',
           imageUrl: 'indrabath',
-          role: 'Fullstack Web Developer',
+          role: 'Full Stack Web Developer',
           status: 'Website that make easier for customers to find travel and transportation services, including information of the company’s, products or services offered, testimoni and contacts.',
           tech: 'PHP Native, Bootstrap, css',
           github: 'null',
@@ -41,6 +41,16 @@ export default {
           role: 'Frontend Web Developer',
           status: 'Correspondence website to help the community take care of administrative needs to the Gilangharjo village, including administrative menu, home page, and direct contacts information.',
           tech: 'CodeIgniter 4, Bootstrap',
+          github: 'null',
+          demo: 'null'
+        },
+        {
+          id: 5,
+          name: 'Penjemputan Anak Sekolah Dengan QR Code',
+          imageUrl: 'penjemputan',
+          role: 'Full Stack Web Developer',
+          status: 'Web app for contactless parent QR check-ins, teacher dashboards, and live lobby status screens built for peak dismissal traffic.',
+          tech: 'Laravel 12, VPS, Alpinejs, MySQL',
           github: 'null',
           demo: 'null'
         }
