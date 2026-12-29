@@ -34,7 +34,7 @@ export default {
   name: 'HomeView',
   data() {
     return {
-      toRotate: ["Junior Web Developer", "Frontend Web Developer", "Master of Informatics Student", "Tech Enthusiast"],
+      toRotate: ["Junior Web Developer", "Full-Stack Web Developer", "Master of Informatics", "Tech Enthusiast", "AI Enthusiast"],
       period: 2000,
       txt: '',
       loopNum: 0,
